@@ -69,10 +69,10 @@ export function renderLandingHTML(landing, fichas, lang = "es", rutas = {}, medi
       ${intro}${secciones}${cierre}
       <p class="proy-acciones">
         <a class="easy-btn" href="mailto:hola@meowrhino.studio?subject=${encodeURIComponent(pickLang(landing.asunto, lang))}">${esc(pickLang(landing.cta, lang))}</a>
-        <a class="easy-btn easy-btn-secundario" href="${esc(rutas.portfolio || "/portfolio")}">${esc(tl.verPortfolio)}</a>
+        <a class="easy-btn easy-btn-secundario" href="${esc(rutas.portfolio || "/becasDigMeow_v2/portfolio")}">${esc(tl.verPortfolio)}</a>
       </p>
       <nav class="proy-pie" aria-label="${esc(t.navegar)}">
-        <a href="${esc(rutas.home || "/")}">meowrhino studio</a>
+        <a href="${esc(rutas.home || "/becasDigMeow_v2/")}">meowrhino studio</a>
         ${otras}
       </nav>
     </article>`;

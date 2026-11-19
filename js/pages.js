@@ -344,7 +344,7 @@ export function renderCondiciones(data) {
       const tone = document.documentElement.getAttribute("data-theme") === "dark" ? "BLANCO" : "NEGRO";
       const logos = (s.logos || []).length
         ? `<div class="footer-logos">${s.logos.map(l =>
-            `<img src="/img/LOGOS/${tone}/${escapeHTML(l.name)}.webp" alt="${escapeHTML(l.alt || '')}" class="footer-logo" data-logo-name="${escapeHTML(l.name)}" ${logoAttrs}>`
+            `<img src="/becasDigMeow_v2/img/LOGOS/${tone}/${escapeHTML(l.name)}.webp" alt="${escapeHTML(l.alt || '')}" class="footer-logo" data-logo-name="${escapeHTML(l.name)}" ${logoAttrs}>`
           ).join("")}</div>`
         : "";
       const frase = s.frase ? `<p class="footer-frase">${escapeHTML(s.frase)}</p>` : "";

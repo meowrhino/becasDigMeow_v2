@@ -100,8 +100,8 @@ export function renderArchivePrerenderHTML(data) {
     <nav class="prerender-nota" aria-label="Esta página usa JavaScript para su navegación interactiva. También puedes ver:">
       <p>Esta página usa JavaScript para su navegación interactiva. También puedes ver:</p>
       <ul>
-        <li><a href="/">meowrhino studio</a></li>
-        <li><a href="/portfolio">las páginas de cada proyecto</a></li>
+        <li><a href="/becasDigMeow_v2/">meowrhino studio</a></li>
+        <li><a href="/becasDigMeow_v2/portfolio">las páginas de cada proyecto</a></li>
       </ul>
       <p>o escríbeme a
         <a href="mailto:hola@meowrhino.studio">hola@meowrhino.studio</a>.</p>

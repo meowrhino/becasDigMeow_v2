@@ -103,7 +103,7 @@ export const slugify = (s) => String(s ?? "")
 // decía /mapa), así que compartir, recargar o volver atrás mentían. Ahora las
 // dos tienen ruta como las demás.
 //
-// Y el portfolio se come a `/proyectos`: el índice lineal de las 21 (con sus
+// Y el portfolio se come a `/becasDigMeow_v2/proyectos`: el índice lineal de las 21 (con sus
 // resúmenes, para quien no ejecuta JS) es ahora el pre-render de la celda, y
 // las fichas cuelgan de ella, /portfolio/<slug>. Una sola página para el
 // trabajo en vez de la rejilla por un lado y la lista por otro. «portfolio» se
@@ -129,40 +129,40 @@ export const slugify = (s) => String(s ?? "")
  */
 export const RUTA_CELDAS = {
   es: {
-    welcome: "/",
-    portfolio: "/portfolio",
-    about: "/about",
-    statement: "/statement",
-    "reseña": "/resena",
-    "metodología": "/metodologia",
-    condiciones: "/condiciones",
-    links: "/links",
-    mapa: "/mapa",
-    buscaminas: "/buscaminas",
+    welcome: "/becasDigMeow_v2",
+    portfolio: "/becasDigMeow_v2/portfolio",
+    about: "/becasDigMeow_v2/about",
+    statement: "/becasDigMeow_v2/statement",
+    "reseña": "/becasDigMeow_v2/resena",
+    "metodología": "/becasDigMeow_v2/metodologia",
+    condiciones: "/becasDigMeow_v2/condiciones",
+    links: "/becasDigMeow_v2/links",
+    mapa: "/becasDigMeow_v2/mapa",
+    buscaminas: "/becasDigMeow_v2/buscaminas",
   },
   en: {
-    welcome: "/en",
-    portfolio: "/en/portfolio",
-    about: "/en/about",
-    statement: "/en/statement",
-    "reseña": "/en/review",
-    "metodología": "/en/methodology",
-    condiciones: "/en/terms",
-    links: "/en/links",
-    mapa: "/en/map",
-    buscaminas: "/en/minesweeper",
+    welcome: "/becasDigMeow_v2/en",
+    portfolio: "/becasDigMeow_v2/en/portfolio",
+    about: "/becasDigMeow_v2/en/about",
+    statement: "/becasDigMeow_v2/en/statement",
+    "reseña": "/becasDigMeow_v2/en/review",
+    "metodología": "/becasDigMeow_v2/en/methodology",
+    condiciones: "/becasDigMeow_v2/en/terms",
+    links: "/becasDigMeow_v2/en/links",
+    mapa: "/becasDigMeow_v2/en/map",
+    buscaminas: "/becasDigMeow_v2/en/minesweeper",
   },
   cat: {
-    welcome: "/ca",
-    portfolio: "/ca/portfolio",
-    about: "/ca/about",
-    statement: "/ca/statement",
-    "reseña": "/ca/ressenya",
-    "metodología": "/ca/metodologia",
-    condiciones: "/ca/condicions",
-    links: "/ca/links",
-    mapa: "/ca/mapa",
-    buscaminas: "/ca/buscamines",
+    welcome: "/becasDigMeow_v2/ca",
+    portfolio: "/becasDigMeow_v2/ca/portfolio",
+    about: "/becasDigMeow_v2/ca/about",
+    statement: "/becasDigMeow_v2/ca/statement",
+    "reseña": "/becasDigMeow_v2/ca/ressenya",
+    "metodología": "/becasDigMeow_v2/ca/metodologia",
+    condiciones: "/becasDigMeow_v2/ca/condicions",
+    links: "/becasDigMeow_v2/ca/links",
+    mapa: "/becasDigMeow_v2/ca/mapa",
+    buscaminas: "/becasDigMeow_v2/ca/buscamines",
   },
 };
 
@@ -172,7 +172,7 @@ export const rutaCelda = (nombre, lang) =>
 
 /**
  * Normaliza un pathname para poder compararlo con la tabla: Cloudflare sirve
- * `metodologia.html` en `/metodologia`, así que las dos formas tienen que
+ * `metodologia.html` en `/becasDigMeow_v2/metodologia`, así que las dos formas tienen que
  * resolver a la misma celda. La barra final tampoco distingue.
  */
 export const normalizarRuta = (pathname) =>

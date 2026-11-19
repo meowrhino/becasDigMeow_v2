@@ -99,7 +99,7 @@ export function renderProyectoHTML(proyecto, seo, lang = "es", rutas = {}, medir
     const m = medirImagen?.(src);
     const tamano = m ? ` width="${m.ancho}" height="${m.alto}"` : "";
     return `
-        <img class="proy-img" src="/${esc(src)}" alt="${esc(altDe(proyecto, i, t))}"${tamano}
+        <img class="proy-img" src="/becasDigMeow_v2/${esc(src)}" alt="${esc(altDe(proyecto, i, t))}"${tamano}
              loading="${i === 0 ? "eager" : "lazy"}" decoding="async">`;
   }).join("");
 
@@ -152,13 +152,13 @@ export function renderProyectoHTML(proyecto, seo, lang = "es", rutas = {}, medir
       <div class="proy-galeria">${galeria}
       </div>${acciones}
       <nav class="proy-pie" aria-label="${esc(t.navegar)}">
-        <a href="${esc(rutas.indice || "/portfolio")}">${esc(t.volverRejilla)}</a>
+        <a href="${esc(rutas.indice || "/becasDigMeow_v2/portfolio")}">${esc(t.volverRejilla)}</a>
       </nav>
     </article>`;
 }
 
 /** Una tarjeta del portfolio (captura, nombre y resumen) enlazada a su ficha. */
-export function tarjetaProyectoHTML({ proyecto, seo }, lang = "es", base = "/portfolio", medirImagen = null) {
+export function tarjetaProyectoHTML({ proyecto, seo }, lang = "es", base = "/becasDigMeow_v2/portfolio", medirImagen = null) {
   // Las capturas van `lazy` y sin medidas no reservaban sitio: al entrar, la
   // página saltaba entera cada vez que llegaba una. Las fichas ya medían sus
   // imágenes (medidasDe, en build-seo.js); el índice no, y era justo la página
@@ -168,7 +168,7 @@ export function tarjetaProyectoHTML({ proyecto, seo }, lang = "es", base = "/por
   return `
         <li class="proy-card">
           <a href="${esc(base)}/${esc(seo.slug)}">
-            <img src="/${esc(proyecto.imagen)}" alt=""${tamano} loading="lazy" decoding="async">
+            <img src="/becasDigMeow_v2/${esc(proyecto.imagen)}" alt=""${tamano} loading="lazy" decoding="async">
             <span class="proy-card-nombre">${esc(proyecto.nombre)}</span>
             <span class="proy-card-kw">${esc(pickLang(seo.resumen, lang))}</span>
           </a>
@@ -195,7 +195,7 @@ function altDe(proyecto, i, t) {
  */
 export function renderIndiceHTML(fichas, lang = "es", rutas = {}, medirImagen = null) {
   const t = UI[lang] || UI.es;
-  const base = rutas.base || "/portfolio";
+  const base = rutas.base || "/becasDigMeow_v2/portfolio";
   const items = fichas.map(f => tarjetaProyectoHTML(f, lang, base, medirImagen)).join("");
   const landings = (rutas.landings || []).map(l => `<a href="${esc(l.href)}">${esc(l.texto)}</a>`).join(" · ");
 

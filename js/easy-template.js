@@ -190,7 +190,7 @@ export function portfolioHTML(data, lang) {
 
     return `
         <div class="pgrid-item">
-          <a class="pgrid-thumb" href="${esc(href)}"><img class="pgrid-img pgrid-img-a" src="/${esc(p.imagen)}"
+          <a class="pgrid-thumb" href="${esc(href)}"><img class="pgrid-img pgrid-img-a" src="/becasDigMeow_v2/${esc(p.imagen)}"
                  alt="${esc(altFor(p))}" width="1600" height="1049"
                  loading="lazy" decoding="async"></a>
           <div class="pgrid-meta">
@@ -328,7 +328,7 @@ export function condicionesHTML(data, lang) {
   const bloques = secciones.map(sec => {
     if (sec.tipo === "subvencion") {
       const logos = (sec.logos || []).map(l =>
-        `<img class="easy-logo" src="/img/LOGOS/NEGRO/${esc(l.name)}.webp" alt="${esc(l.alt || "")}"
+        `<img class="easy-logo" src="/becasDigMeow_v2/img/LOGOS/NEGRO/${esc(l.name)}.webp" alt="${esc(l.alt || "")}"
               data-logo-name="${esc(l.name)}" loading="lazy" decoding="async">`).join("");
       return `
       <div class="easy-legal-bloque" id="financiacion">

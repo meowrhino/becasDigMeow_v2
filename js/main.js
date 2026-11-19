@@ -150,7 +150,7 @@ if (prerender) {
 // `proyectos` llegó a estar aquí, a la derecha del portfolio, y duró un día: era
 // la lista de las 21 al lado de la rejilla de capturas, o sea lo mismo contado
 // sin lo único que convence, que son las imágenes. El índice no se ha perdido:
-// es el pre-render de la celda portfolio, en `/portfolio`, que es donde le sirve
+// es el pre-render de la celda portfolio, en `/becasDigMeow_v2/portfolio`, que es donde le sirve
 // a un buscador.
 //
 // La rejilla ya no se escribe aquí: sale del reparto que tenga guardado esta

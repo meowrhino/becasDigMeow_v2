@@ -63,7 +63,7 @@ function aplicarTema(tema) {
 export function sincronizarLogosTema(tema = getTema()) {
   const tone = tema === "dark" ? "BLANCO" : "NEGRO";
   document.querySelectorAll("img[data-logo-name]").forEach(img => {
-    img.src = `/img/LOGOS/${tone}/${img.dataset.logoName}.webp`;
+    img.src = `/becasDigMeow_v2/img/LOGOS/${tone}/${img.dataset.logoName}.webp`;
   });
 }
 

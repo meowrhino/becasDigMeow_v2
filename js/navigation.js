@@ -504,7 +504,7 @@ function actualizarURL(historial = true) {
   history.replaceState(null, "", nuevoHash || window.location.pathname);
 }
 
-/** `metodologia.html`, `/metodologia/` y `/metodologia` son la misma ruta. */
+/** `metodologia.html`, `/becasDigMeow_v2/metodologia/` y `/becasDigMeow_v2/metodologia` son la misma ruta. */
 const normalizar = (ruta) =>
   (String(ruta ?? "").replace(/\.html$/, "").replace(/\/+$/, "") || "/");
 

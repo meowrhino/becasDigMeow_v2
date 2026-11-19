@@ -34,7 +34,7 @@ import { setupKeyboardNav, setupResizeDebounce } from "./shell.js";
 let archiveData = null;
 
 async function cargarDatosArchive() {
-  archiveData = await fetchJson("/archive-data.json");
+  archiveData = await fetchJson("/becasDigMeow_v2/archive-data.json");
   return archiveData;
 }
 

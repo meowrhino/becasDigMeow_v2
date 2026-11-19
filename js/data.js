@@ -17,7 +17,7 @@ let dataCache = null;
  * variantes (index.html, en.html, ca.html — ver build-seo.js) para que cada
  * idioma tenga su URL indexable, así que cambiar de idioma es navegar.
  */
-export const RUTA_IDIOMA = { es: "/", en: "/en", cat: "/ca" };
+export const RUTA_IDIOMA = { es: "/becasDigMeow_v2/", en: "/becasDigMeow_v2/en", cat: "/becasDigMeow_v2/ca" };
 
 /**
  * Detecta idioma desde `navigator.language(s)`. Catalán se mapea a "cat"
@@ -45,7 +45,7 @@ function detectarIdiomaNavegador() {
 function idiomaDeLaRuta() {
   // Cloudflare sirve en.html como /en, así que normalizamos ambas formas.
   const ruta = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "") || "/";
-  if (ruta === "/index") return "es";
+  if (ruta === "/becasDigMeow_v2/index") return "es";
   // Todas las celdas del lienzo tienen ruta por idioma, no solo la portada:
   // quien cae en /en/about desde una búsqueda en inglés tiene que ver inglés
   // aunque su última visita fuera en otro idioma. La tabla es la de rutas.js,
@@ -211,7 +211,7 @@ export async function cargarDatos() {
   // aplicación se sirve en /about y en /en/about, y una ruta relativa buscaría
   // el JSON en /en/data.json. Misma razón en las rutas de imagen del portfolio
   // y de los logos del pie.
-  dataCache = await fetchJson("/data.json");
+  dataCache = await fetchJson("/becasDigMeow_v2/data.json");
   return dataCache;
 }
 
