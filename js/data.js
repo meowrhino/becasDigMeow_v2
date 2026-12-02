@@ -54,7 +54,10 @@ function idiomaDeLaRuta() {
 }
 
 // Prioridad: idioma que impone la URL > preferencia guardada > navegador.
-const idiomaGuardado = localStorage.getItem("lang");
+// localStorage se comparte con todas las webs de meowrhino.github.io: clave propia.
+const LANG_KEY = "becasDigMeow_v2:lang";
+let idiomaGuardado = null;
+try { idiomaGuardado = localStorage.getItem(LANG_KEY); } catch { /* sin almacenamiento */ }
 export let currentLang = idiomaDeLaRuta()
   ?? (idiomaGuardado && LANGS.includes(idiomaGuardado) ? idiomaGuardado : detectarIdiomaNavegador());
 
@@ -180,13 +183,13 @@ export function attachLangListeners(container, onLangChange) {
       // viejo (`#buscaminas`) te llevaba allí.
       if (idiomaDeLaRuta()) {
         e.preventDefault();
-        try { localStorage.setItem("lang", lang); } catch { /* sin almacenamiento: la URL ya manda */ }
+        try { localStorage.setItem(LANG_KEY, lang); } catch { /* sin almacenamiento: la URL ya manda */ }
         location.href = destinoIdioma(lang) || RUTA_IDIOMA[lang];
         return;
       }
 
       currentLang = lang;
-      localStorage.setItem("lang", lang);
+      try { localStorage.setItem(LANG_KEY, lang); } catch { /* sin almacenamiento */ }
       sincronizarLangDocumento(lang);
       syncAllLangButtons();
       // Purga huérfanos (contenedor ya fuera del DOM) recorriendo hacia atrás
