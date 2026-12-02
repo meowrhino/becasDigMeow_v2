@@ -1295,6 +1295,12 @@
         "urlLabel": "christine"
       },
       {
+        "nombre": "parlamalament",
+        "imagen": "img/parlamalament/1.webp",
+        "imagenesSecundarias": 3,
+        "url": "https://parlamalament.com"
+      },
+      {
         "nombre": "villagranota",
         "imagen": "img/villagranota/1.webp",
         "imagenesSecundarias": 0,
