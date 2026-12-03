@@ -1129,10 +1129,16 @@
   "portfolio": {
     "proyectos": [
       {
-        "nombre": "oriol colomer",
-        "imagen": "img/oriolcolomer/1.webp",
-        "imagenesSecundarias": 2,
-        "url": "https://oriolcolomerdelgado.com"
+        "nombre": "lasadcum",
+        "imagen": "img/lasadcum/1.webp",
+        "imagenesSecundarias": 3,
+        "url": "https://lasadcum.com"
+      },
+      {
+        "nombre": "la diegol",
+        "imagen": "img/ladiegol/1.webp",
+        "imagenesSecundarias": 3,
+        "url": "https://ladiegol.com"
       },
       {
         "nombre": "pol roig",
@@ -1141,16 +1147,16 @@
         "url": "https://polroigvalldosera.com"
       },
       {
+        "nombre": "oriol colomer",
+        "imagen": "img/oriolcolomer/1.webp",
+        "imagenesSecundarias": 2,
+        "url": "https://oriolcolomerdelgado.com"
+      },
+      {
         "nombre": "almudena gonzalez",
         "imagen": "img/almarbra/1.webp",
         "imagenesSecundarias": 2,
         "url": "https://almarbra.com"
-      },
-      {
-        "nombre": "la diegol",
-        "imagen": "img/ladiegol/1.webp",
-        "imagenesSecundarias": 2,
-        "url": "https://ladiegol.com"
       },
       {
         "nombre": "tat ara",
